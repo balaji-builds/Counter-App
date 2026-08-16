@@ -115,3 +115,21 @@ h1 {
 h2 {
     color: #1E3A8A;
 }
+
+/* --- MOBILE RESPONSIVE STYLES --- */
+@media screen and (max-width: 450px) {
+    #btns {
+        flex-direction: column; /* Stacks the buttons vertically */
+        gap: 15px; /* Adds space between the stacked buttons */
+        padding: 0 20px;
+    }
+
+    #decreaseBtn,
+    #resetBtn,
+    #increaseBtn {
+        width: 100%; /* Makes buttons fill the whole card width */
+        max-width: none; 
+        padding: 15px 0; /* Taller buttons for easier tapping */
+        font-size: 16px;
+    }
+}
