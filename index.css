@@ -1,0 +1,92 @@
+body{
+    margin: 0;
+    height: 100vh;
+    font-family: sans-serif;
+    background-color: rgb(230, 218, 218);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#card {
+    width: 90%;           
+    max-width: 400px;     
+    height: 400px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    box-shadow: 10px 10px 50px black;
+}
+#counter{
+    width: 200px;
+    height: 200px;
+    border: 1px solid;
+    border-radius: 100px;
+}
+h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%; 
+    margin: 0;    
+    font-size: 80px;
+}
+#btns{
+    padding: 30px;
+}
+#decreaseBtn{
+    font-weight: bold;
+    font-size: 15px;
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+    width: 100px;
+    background-color: blue;
+    color: white;
+}
+#decreaseBtn:hover{
+    background-color: rgb(95, 95, 161);
+    cursor: pointer;
+}
+#decreaseBtn:active{
+    background-color: lightblue;
+}
+#increaseBtn{
+    font-weight: bold;
+    font-size: 15px;
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+    width: 100px;
+    background-color: green;
+    color: white;
+}
+#increaseBtn:hover{
+    background-color: rgb(101, 151, 101);
+    cursor: pointer;
+}
+#increaseBtn:active{
+    background-color: lightgreen;
+}
+#resetBtn{
+    font-weight: bold;
+    font-size: 15px;
+    padding: 15px;
+    width: 100px;
+    border-radius: 10px;
+    border: none;
+    background-color: red;
+    color: white;
+}
+#resetBtn:hover{
+    background-color: tomato;
+    cursor: pointer;
+}
+#resetBtn:active{
+    background-color: lightcoral;
+}
+h2{
+    color: #1E3A8A;
+}
